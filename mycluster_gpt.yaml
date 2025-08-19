@@ -1,0 +1,10 @@
+ingress:
+  type: NodePort
+nginx:
+  httpsNodePort: 32443
+  httpNodePort: 32080
+whisk:
+  ingress:
+    apiHostName: master.k8s
+    apiHostPort: 32080
+    useInternally: true
